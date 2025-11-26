@@ -1,0 +1,10 @@
+{
+    "name": "anime-fact-server",
+    "version": "1.0.0",
+    "description": "Simple Anime Fact API for Render deployment",
+    "main": "api_server.js",
+    "scripts": {
+        "start": "node api_server.js"
+    },
+    "dependencies": {}
+}
